@@ -1,1 +1,3 @@
 Welcome to the OpenPV wiki!
+
+I want all interested people to be as enthusiastic about small photovoltaic systems as I was as a hobbyist - from the first very simple construction of the basic photovoltaic system to a complete integrated and automated system open for further extensions. You can take this project as a blueprint for your own system or just implement parts of it. Most parts are based on great open source projects like OpenDTU or Volkszaehler.org.
